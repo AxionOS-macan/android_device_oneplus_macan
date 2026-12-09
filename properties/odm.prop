@@ -2,6 +2,10 @@
 import /odm/etc/${ro.boot.prjname}/build.default.prop
 ro.product.property_source_order=odm,vendor,product,system_ext,system
 
+# Market name
+ro.vendor.oplus.market.enname=OnePlus 15R
+ro.vendor.oplus.market.name=OnePlus 15R
+
 # Sensors
 ro.vendor.oplus.sensor.brl_receive=true
 ro.vendor.oplus.sensor.high_pwm_rgb=true
